@@ -72,7 +72,7 @@ L'interpreteur construit le XML :
 ```
 
 ### XML -> JSon
-Depuis le XML précédent, le traducteur ressort le JSon suivant :
+Depuis le XML précédent, le traducteur ressort le JSon suivant (optionel) :
 ```
 {
   "marin": {
