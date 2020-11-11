@@ -6,7 +6,7 @@ JnX ("Json and Xml") est un projet d’interpréteur fait dans le cadre du cours
   * Yacc 
   * Lex
 * Parsing en arbre AST
-* Interpréteur récursif
+* Interpréteur récursif (arbre AST -> JSON)
 * Gestion de variables (boucle foreach)
 
 ## Objectifs
