@@ -71,8 +71,8 @@ L'interpreteur construit le XML :
 </marin>
 ```
 
-### XML -> JSon
-Depuis le XML précédent, le traducteur ressort le JSon suivant (optionel) :
+### [optionnel] XML -> JSon
+Depuis le XML précédent, le traducteur ressort le JSon suivant :
 ```
 {
   "marin": {
